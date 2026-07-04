@@ -1,0 +1,10 @@
+# data files (download from NASA, not committed)
+*_FD001.txt
+data/
+
+# python / notebook junk
+__pycache__/
+.ipynb_checkpoints/
+*.h5
+*.keras
+.env
